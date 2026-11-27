@@ -74,3 +74,9 @@ select {
 #content select {
   font: inherit;
 }
+
+#content .glossary-term:focus-visible,
+#content .glossary-term[data-glossary-focus] {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}

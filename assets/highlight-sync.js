@@ -8,7 +8,7 @@
   var ACTIVE_BLOCK_CLASS = "tts-active-block";
   var WORD_ATTRIBUTE = "data-word-index";
   var WORD_PATTERN = /[\p{L}\p{N}]+(?:['’][\p{L}\p{N}]+)*/gu;
-  var originalProxyHtml = new WeakMap();
+  var wrappedProxies = new WeakSet();
   var knownProxies = new Set();
   var scheduled = false;
 
@@ -211,16 +211,18 @@
   }
 
   function wrapProxyWords(proxy) {
-    if (!originalProxyHtml.has(proxy)) originalProxyHtml.set(proxy, proxy.innerHTML);
-    if (proxy.querySelector("[data-proxy-word-index]")) return;
+    if (wrappedProxies.has(proxy)) return;
+    wrappedProxies.add(proxy);
 
     var flowRoot = proxy;
     if (proxy.matches(".guide-callout-copy, .speech-panel")) {
-      var flow = document.createElement("span");
-      flow.className = "tts-inline-flow";
-      while (proxy.firstChild) flow.appendChild(proxy.firstChild);
-      proxy.appendChild(flow);
-      flowRoot = flow;
+      flowRoot = proxy.querySelector(":scope > .tts-inline-flow");
+      if (!flowRoot) {
+        flowRoot = document.createElement("span");
+        flowRoot.className = "tts-inline-flow";
+        while (proxy.firstChild) flowRoot.appendChild(proxy.firstChild);
+        proxy.appendChild(flowRoot);
+      }
     }
 
     var walker = document.createTreeWalker(flowRoot, NodeFilter.SHOW_TEXT);
@@ -253,23 +255,13 @@
   }
 
   function restoreProxy(proxy) {
-    if (!originalProxyHtml.has(proxy)) {
-      proxy.classList.remove(ACTIVE_BLOCK_CLASS);
-      return;
-    }
-    if (proxy.querySelector("input, textarea, select, button")) {
+    if (wrappedProxies.has(proxy)) {
       proxy.querySelectorAll("[data-proxy-word-index]").forEach(function (span) {
-        span.replaceWith(document.createTextNode(span.textContent || ""));
-      });
-      proxy.querySelectorAll(".tts-inline-flow").forEach(function (flow) {
-        while (flow.firstChild) proxy.insertBefore(flow.firstChild, flow);
-        flow.remove();
+        span.replaceWith(...span.childNodes);
       });
       proxy.normalize();
-    } else {
-      proxy.innerHTML = originalProxyHtml.get(proxy);
+      wrappedProxies.delete(proxy);
     }
-    originalProxyHtml.delete(proxy);
     proxy.classList.remove(ACTIVE_BLOCK_CLASS);
   }
 

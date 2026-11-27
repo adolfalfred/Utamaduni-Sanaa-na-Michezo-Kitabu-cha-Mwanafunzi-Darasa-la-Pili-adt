@@ -1,1 +1,1884 @@
-{}
+{
+  "adhana": {
+    "word": "adhana",
+    "emoji": "🕌📢",
+    "definition": "Wito unaowakumbusha Waislamu kuwa wakati wa kusali umefika.",
+    "variations": [],
+    "pages": [
+      "pg024026_sec002"
+    ]
+  },
+  "ala za muziki": {
+    "word": "ala za muziki",
+    "emoji": "🥁",
+    "definition": "Vifaa vinavyotumiwa kutoa sauti za muziki. Ngoma na filimbi ni mifano.",
+    "variations": [
+      "ala gani za muziki",
+      "ala tatu za muziki"
+    ],
+    "pages": [
+      "pg049051_sec002",
+      "pg051_sec002"
+    ]
+  },
+  "alfajiri": {
+    "word": "alfajiri",
+    "emoji": "🌅",
+    "definition": "Wakati wa mapema sana asubuhi, kabla ya jua kuchomoza.",
+    "variations": [],
+    "pages": [
+      "pg024026_sec002"
+    ]
+  },
+  "bainisha": {
+    "word": "bainisha",
+    "definition": "Tambua jambo, kisha litaje au ulieleze kwa uwazi.",
+    "variations": [
+      "ulizozibaini"
+    ],
+    "pages": [
+      "pg007009_sec001",
+      "pg013014_sec002",
+      "pg014016_sec002",
+      "pg021_sec001",
+      "pg039_sec001",
+      "pg051_sec002"
+    ]
+  },
+  "baruapepe": {
+    "word": "baruapepe",
+    "emoji": "📧",
+    "definition": "Ujumbe unaotumwa au kupokewa kupitia mtandao.",
+    "variations": [],
+    "pages": [
+      "pg002_sec001"
+    ]
+  },
+  "bata": {
+    "word": "bata",
+    "emoji": "🦆",
+    "definition": "Ndege mwenye mdomo mpana anayeweza kuogelea majini.",
+    "variations": [],
+    "pages": [
+      "pg014016_sec002",
+      "pg021_sec001"
+    ]
+  },
+  "biashara": {
+    "word": "biashara",
+    "emoji": "🛒💰",
+    "definition": "Kununua na kuuza vitu au kutoa huduma ili kupata faida.",
+    "variations": [
+      "kibiashara"
+    ],
+    "pages": [
+      "pg014016_sec002",
+      "pg016018_sec002",
+      "pg018019_sec002",
+      "pg020_sec001",
+      "pg021_sec001"
+    ]
+  },
+  "bidhaa": {
+    "word": "bidhaa",
+    "emoji": "📦",
+    "definition": "Kitu kinachouzwa au kununuliwa, kama sabuni, nguo au daftari.",
+    "variations": [],
+    "pages": [
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg042043_sec001"
+    ]
+  },
+  "bofya": {
+    "word": "bofya",
+    "emoji": "🖱️",
+    "definition": "Bonyeza kitufe cha kipanya cha kompyuta au sehemu unayotaka kwenye skrini.",
+    "variations": [
+      "ubonyeze"
+    ],
+    "pages": [
+      "pg068071_sec001"
+    ]
+  },
+  "chaki": {
+    "word": "chaki",
+    "definition": "Kijiti kinachotumika kuandika au kuchora kwenye ubao. Huacha alama ya unga.",
+    "pages": [
+      "pg036037_sec002"
+    ]
+  },
+  "chambo": {
+    "word": "chambo",
+    "emoji": "🪱🎣",
+    "definition": "Chakula, kama mdudu, kinachowekwa kwenye ndoano ili kuvutia samaki.",
+    "variations": [],
+    "pages": [
+      "pg018019_sec002"
+    ]
+  },
+  "chane za ukindu": {
+    "word": "chane za ukindu",
+    "image": "./images/pg038-embedded-01.jpg",
+    "definition": "Vipande virefu na vyembamba vya majani ya ukindu vinavyounganishwa katika ususi.",
+    "pages": [
+      "pg038_sec001"
+    ]
+  },
+  "chanuo": {
+    "word": "chanuo",
+    "emoji": "🪮",
+    "definition": "Kifaa chenye meno madogo kinachotumiwa kuchana nywele.",
+    "pages": [
+      "pg039_sec001"
+    ]
+  },
+  "dagaa": {
+    "word": "dagaa",
+    "emoji": "🐟",
+    "definition": "Samaki wadogo ambao mara nyingi hukaushwa kabla ya kupikwa.",
+    "variations": [],
+    "pages": [
+      "pg018019_sec002",
+      "pg021_sec001"
+    ]
+  },
+  "dango": {
+    "word": "dango",
+    "image": "./images/pg062-embedded-01.png",
+    "definition": "Mchoro wa miduara yenye kitovu kimoja. Kwenye mchezo huu, hupata alama kulingana na mahali mpira unapougonga.",
+    "pages": [
+      "pg057063_sec001"
+    ]
+  },
+  "desturi": {
+    "word": "desturi",
+    "definition": "Jambo ambalo watu wa jamii wamezoea kufanya, kama namna ya kusalimiana.",
+    "pages": [
+      "pg049051_sec002"
+    ]
+  },
+  "dini": {
+    "word": "dini",
+    "definition": "Imani ambayo watu hufuata pamoja na namna zao za kuabudu. Mifano ni Uislamu, Ukristo na Uhindu.",
+    "variations": [],
+    "pages": [
+      "pg022_sec001",
+      "pg023024_sec001"
+    ]
+  },
+  "duara": {
+    "word": "duara",
+    "emoji": "⭕",
+    "definition": "Umbo la mviringo ambalo halina kona.",
+    "variations": [
+      "mduara"
+    ],
+    "pages": [
+      "pg052056_sec001",
+      "pg057063_sec001"
+    ]
+  },
+  "duka": {
+    "word": "duka",
+    "image": "./images/pg020-embedded-01.jpg",
+    "definition": "Mahali ambapo watu huuza na kununua bidhaa.",
+    "variations": [
+      "dukani"
+    ],
+    "pages": [
+      "pg020_sec001",
+      "pg043045_sec002"
+    ]
+  },
+  "eneo huru": {
+    "word": "eneo huru",
+    "image": "./images/pg064-embedded-02.png",
+    "definition": "Sehemu iliyo kati ya maeneo ya timu mbili. Katika mchezo wa kutafuta mpira, wachezaji hawaruhusiwi kuingia humo.",
+    "pages": [
+      "pg064067_sec001"
+    ]
+  },
+  "eneo la kulinda": {
+    "word": "eneo la kulinda",
+    "image": "./images/pg064-embedded-02.png",
+    "definition": "Sehemu ya uwanja ambako timu hucheza na kuzuia timu nyingine kupitisha mpira.",
+    "pages": [
+      "pg064067_sec001"
+    ]
+  },
+  "eneo la kutafutia": {
+    "word": "eneo la kutafutia",
+    "image": "./images/pg064-embedded-02.png",
+    "definition": "Sehemu iliyo nyuma ya timu pinzani ambako mtafutaji husubiri mpira.",
+    "pages": [
+      "pg064067_sec001"
+    ]
+  },
+  "faida": {
+    "word": "faida",
+    "definition": "Jambo zuri unalopata kutokana na kufanya kitu. Katika biashara, ni fedha zinazobaki baada ya kutoa gharama.",
+    "variations": [],
+    "pages": [
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg027_sec001",
+      "pg042043_sec001",
+      "pg048049_sec001",
+      "pg051_sec002",
+      "pg052056_sec001",
+      "pg057063_sec001"
+    ]
+  },
+  "fisi": {
+    "word": "fisi",
+    "image": "./images/pg045-embedded-01.png",
+    "definition": "Mnyama wa porini. Mara nyingi sehemu ya mbele ya mwili wake iko juu kuliko ya nyuma.",
+    "pages": [
+      "pg043045_sec002"
+    ]
+  },
+  "fito": {
+    "word": "fito",
+    "definition": "Vijiti virefu vya miti vinavyotumika kujenga kuta au paa la nyumba.",
+    "variations": [],
+    "pages": [
+      "pg007009_sec001",
+      "pg009011_sec002",
+      "pg011013_sec002",
+      "pg013014_sec002"
+    ]
+  },
+  "GCompris": {
+    "word": "GCompris",
+    "emoji": "🎮",
+    "definition": "Programu yenye michezo ya kujifunzia. Inaweza kutumiwa kwenye kompyuta, simu janja au tabuleti.",
+    "pages": [
+      "pg068071_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "goli": {
+    "word": "goli",
+    "emoji": "🥅",
+    "definition": "Sehemu ambayo mchezaji analenga kuingiza mpira ili kufunga bao.",
+    "variations": [
+      "golini"
+    ],
+    "pages": [
+      "pg068071_sec001"
+    ]
+  },
+  "golikipa": {
+    "word": "golikipa",
+    "emoji": "🥅",
+    "definition": "Mchezaji anayelinda goli. Kazi yake ni kuzuia mpira usiingie golini.",
+    "variations": [
+      "mlinda mlango"
+    ],
+    "pages": [
+      "pg068071_sec001"
+    ]
+  },
+  "haki": {
+    "word": "haki",
+    "definition": "Jambo ambalo mtu anastahili kupata, kama nafasi ya kwenda shule.",
+    "pages": [
+      "pg002_sec001",
+      "pg040041_sec001"
+    ]
+  },
+  "hazina": {
+    "word": "hazina",
+    "emoji": "💎",
+    "definition": "Mali yenye thamani ambayo watu huitunza. Madini ni mfano wa hazina ya nchi.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "ibada": {
+    "word": "ibada",
+    "emoji": "🙏",
+    "definition": "Matendo ya kuabudu kulingana na imani ya mtu, kama kusali.",
+    "variations": [],
+    "pages": [
+      "pg022_sec001",
+      "pg023024_sec001",
+      "pg027_sec001"
+    ]
+  },
+  "imani": {
+    "word": "imani",
+    "definition": "Jambo ambalo mtu anaamini. Katika somo hili, inahusu mambo ambayo watu huamini katika dini zao.",
+    "variations": [
+      "kiimani"
+    ],
+    "pages": [
+      "pg006_sec001",
+      "pg022_sec001",
+      "pg023024_sec001",
+      "pg024026_sec002",
+      "pg027_sec001",
+      "pg049051_sec002"
+    ]
+  },
+  "jamii": {
+    "word": "jamii",
+    "emoji": "👥",
+    "definition": "Kundi la watu wanaoishi pamoja au wanaoshirikiana katika maisha yao.",
+    "variations": [],
+    "pages": [
+      "pg007009_sec001",
+      "pg009011_sec002",
+      "pg011013_sec002",
+      "pg013014_sec002",
+      "pg014016_sec002",
+      "pg016018_sec002",
+      "pg018019_sec002",
+      "pg020_sec001",
+      "pg021_sec001",
+      "pg022_sec001",
+      "pg023024_sec001",
+      "pg024026_sec002",
+      "pg027_sec001",
+      "pg039_sec001",
+      "pg042043_sec001",
+      "pg049051_sec002",
+      "pg051_sec002"
+    ]
+  },
+  "jedwali": {
+    "word": "jedwali",
+    "definition": "Mpangilio wa taarifa katika safu za kwenda chini na mistari ya kwenda upande.",
+    "variations": [],
+    "pages": [
+      "pg016018_sec002",
+      "pg021_sec001"
+    ]
+  },
+  "kanga": {
+    "word": "kanga",
+    "definition": "Ndege wa jamii ya kuku mwenye manyoya yenye madoadoa madogo. Kanga anaweza kufugwa.",
+    "variations": [],
+    "pages": [
+      "pg014016_sec002"
+    ]
+  },
+  "kanisa": {
+    "word": "kanisa",
+    "emoji": "⛪",
+    "definition": "Mahali ambapo Wakristo hukutana kuabudu na kusali.",
+    "variations": [
+      "kanisani"
+    ],
+    "pages": [
+      "pg024026_sec002"
+    ]
+  },
+  "kengele": {
+    "word": "kengele",
+    "emoji": "🔔",
+    "definition": "Kifaa kinachotoa mlio kinapogongwa au kutikiswa.",
+    "variations": [],
+    "pages": [
+      "pg024026_sec002"
+    ]
+  },
+  "kichekesho": {
+    "word": "kichekesho",
+    "emoji": "😄",
+    "definition": "Jambo, hadithi au mchezo unaowafanya watu wacheke.",
+    "variations": [
+      "vichekesho"
+    ],
+    "pages": [
+      "pg043045_sec002"
+    ]
+  },
+  "kielelezo": {
+    "word": "kielelezo",
+    "image": "./images/pg064-embedded-02.png",
+    "definition": "Picha au mchoro unaosaidia kueleza jambo. Hapa unaonesha jinsi uwanja ulivyogawanywa.",
+    "pages": [
+      "pg064067_sec001"
+    ]
+  },
+  "kijiti": {
+    "word": "kijiti",
+    "image": "./images/pg055-embedded-01.jpg",
+    "definition": "Kipande kidogo cha mti. Katika mbio hizi, wachezaji hukabidhiana kijiti.",
+    "variations": [
+      "vijiti"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg052056_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "kilimo": {
+    "word": "kilimo",
+    "image": "./images/pg017-embedded-01.jpg",
+    "definition": "Shughuli ya kupanda na kutunza mimea ili kupata mazao.",
+    "variations": [],
+    "pages": [
+      "pg014016_sec002",
+      "pg016018_sec002",
+      "pg021_sec001"
+    ]
+  },
+  "kinyago": {
+    "word": "kinyago",
+    "image": "./images/pg047-embedded-01.jpg",
+    "definition": "Umbo lililotengenezwa kufanana na mtu, mnyama au kitu. Kinyago cha uso huvaliwa wakati wa kuigiza.",
+    "pages": [
+      "pg033035_sec002",
+      "pg039_sec001",
+      "pg046047_sec002"
+    ]
+  },
+  "kipenyo": {
+    "word": "kipenyo",
+    "emoji": "↔️",
+    "definition": "Umbali kutoka ukingo mmoja wa duara hadi ukingo wa pili, ukipita katikati ya duara.",
+    "pages": [
+      "pg052056_sec001"
+    ]
+  },
+  "kitambaa": {
+    "word": "kitambaa",
+    "definition": "Kitu kinachotengenezwa kwa kuunganisha nyuzi. Kinaweza kutumiwa kushona nguo au mfuko.",
+    "variations": [
+      "vitambaa"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg030031_sec002",
+      "pg039_sec001"
+    ]
+  },
+  "kivuli": {
+    "word": "kivuli",
+    "image": "./images/pg045-embedded-01.png",
+    "definition": "Sehemu yenye giza kidogo inayotokea mtu au kitu kinapozuia mwanga.",
+    "pages": [
+      "pg043045_sec002"
+    ]
+  },
+  "kondoo": {
+    "word": "kondoo",
+    "emoji": "🐑",
+    "definition": "Mnyama anayefugwa. Baadhi ya kondoo hutupatia nyama au sufu.",
+    "variations": [],
+    "pages": [
+      "pg014016_sec002",
+      "pg021_sec001"
+    ]
+  },
+  "koni": {
+    "word": "koni",
+    "image": "./images/pg053-embedded-01.jpg",
+    "definition": "Alama yenye umbo pana chini na jembamba juu. Koni huwekwa uwanjani kuonesha mahali pa kuanzia, kugeukia au kufuata.",
+    "pages": [
+      "pg052056_sec001"
+    ]
+  },
+  "kudaka": {
+    "word": "kudaka",
+    "emoji": "🤲",
+    "definition": "Kuushika mpira kwa mikono unapokuja hewani kabla haujafika chini.",
+    "variations": [
+      "atadaka"
+    ],
+    "pages": [
+      "pg064067_sec001"
+    ]
+  },
+  "kudhulumu": {
+    "word": "kudhulumu",
+    "definition": "Kumnyima mtu haki yake au kuchukua kitu chake isivyo haki.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "kudundisha": {
+    "word": "kudundisha",
+    "definition": "Kugongesha mpira chini ili uruke tena.",
+    "variations": [
+      "kudunda"
+    ],
+    "pages": [
+      "pg057063_sec001"
+    ]
+  },
+  "kufuma": {
+    "word": "kufuma",
+    "image": "./images/pg029-embedded-01.jpg",
+    "definition": "Kutengeneza vitu kama kofia na sweta kwa kuunganisha vitanzi vya uzi kwa sindano au kijiti maalumu.",
+    "variations": [
+      "ufumaji",
+      "fuma"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg039_sec001"
+    ]
+  },
+  "kuigiza": {
+    "word": "kuigiza",
+    "emoji": "🎭",
+    "definition": "Kutenda kana kwamba wewe ni mtu au mnyama mwingine, kwa kuiga sauti, sura au matendo yake.",
+    "variations": [
+      "igiza",
+      "unaniigiza"
+    ],
+    "pages": [
+      "pg042043_sec001",
+      "pg043045_sec002",
+      "pg046047_sec002"
+    ]
+  },
+  "kujikunja": {
+    "word": "kujikunja",
+    "emoji": "🤸",
+    "definition": "Kupinda sehemu za mwili, kama magoti au mgongo.",
+    "pages": [
+      "pg048049_sec001"
+    ]
+  },
+  "kujinyoosha": {
+    "word": "kujinyoosha",
+    "emoji": "🤸",
+    "definition": "Kuvuta mwili au viungo hadi vinapokuwa vimenyooka.",
+    "variations": [
+      "kunyoosha viungo",
+      "nyoosha viungo"
+    ],
+    "pages": [
+      "pg048049_sec001",
+      "pg052056_sec001",
+      "pg057063_sec001",
+      "pg064067_sec001"
+    ]
+  },
+  "kukemea": {
+    "word": "kukemea",
+    "definition": "Kumwambia mtu kwa msisitizo aache kufanya jambo baya.",
+    "variations": [
+      "tuwakemee"
+    ],
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "kukokota mpira": {
+    "word": "kukokota mpira",
+    "emoji": "⚽",
+    "definition": "Kusogeza mpira kwa kuugusa taratibu kwa miguu unapoenda nao.",
+    "variations": [
+      "kukokota"
+    ],
+    "pages": [
+      "pg057063_sec001",
+      "pg064067_sec001"
+    ]
+  },
+  "kulenga shabaha": {
+    "word": "kulenga shabaha",
+    "emoji": "🎯",
+    "definition": "Kuelekeza kitu kama mpira mahali unapotaka kipige.",
+    "variations": [
+      "ninalenga shabaha",
+      "shabaha"
+    ],
+    "pages": [
+      "pg057063_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "kumpasia": {
+    "word": "kumpasia",
+    "emoji": "⚽",
+    "definition": "Kumtumia mwenzako mpira kwa kuurusha au kuupiga.",
+    "variations": [
+      "pasi",
+      "itapasiana"
+    ],
+    "pages": [
+      "pg064067_sec001"
+    ]
+  },
+  "kundi": {
+    "word": "kundi",
+    "emoji": "👥",
+    "definition": "Watu, wanyama au vitu vilivyowekwa pamoja.",
+    "pages": [
+      "pg013014_sec002"
+    ]
+  },
+  "kushona": {
+    "word": "kushona",
+    "image": "./images/pg030-embedded-01.jpg",
+    "definition": "Kuunganisha vipande vya kitambaa kwa kupitisha uzi kwa sindano.",
+    "variations": [
+      "ushonaji"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg030031_sec002",
+      "pg039_sec001"
+    ]
+  },
+  "kutamba": {
+    "word": "kutamba",
+    "emoji": "🗣️",
+    "definition": "Kutamka maneno kwa sauti na hisia mbele ya watu, kama wakati wa kusoma ngonjera.",
+    "variations": [
+      "tamba"
+    ],
+    "pages": [
+      "pg040041_sec001",
+      "pg042043_sec001"
+    ]
+  },
+  "kutia nakshi": {
+    "word": "kutia nakshi",
+    "emoji": "🎨",
+    "definition": "Kupendezesha kitu kwa kukiongezea rangi, michoro au mapambo.",
+    "variations": [
+      "kunakshi",
+      "tia nakshi",
+      "utiaji nakshi",
+      "nakshi"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg035036_sec002",
+      "pg036037_sec002",
+      "pg039_sec001"
+    ]
+  },
+  "kuvaa uhusika": {
+    "word": "kuvaa uhusika",
+    "emoji": "🎭",
+    "definition": "Kuigiza kama mtu, mnyama au mhusika wa hadithi kwa kufuata tabia na matendo yake.",
+    "pages": [
+      "pg046047_sec002"
+    ]
+  },
+  "kuviringisha": {
+    "word": "kuviringisha",
+    "emoji": "⚽",
+    "definition": "Kufanya kitu cha mviringo, kama mpira, kizunguke kikisogea juu ya ardhi.",
+    "variations": [
+      "viringisha"
+    ],
+    "pages": [
+      "pg057063_sec001"
+    ]
+  },
+  "linganisha": {
+    "word": "linganisha",
+    "definition": "Chunguza vitu viwili au zaidi ili kuona vinavyofanana na vinavyotofautiana.",
+    "variations": [],
+    "pages": [
+      "pg007009_sec001"
+    ]
+  },
+  "maadili": {
+    "word": "maadili",
+    "definition": "Kanuni za kutenda mema, kama kuwa mwaminifu, kuwaheshimu watu na kuwajali wengine.",
+    "variations": [
+      "kimaadili"
+    ],
+    "pages": [
+      "pg006_sec001",
+      "pg022_sec001",
+      "pg049051_sec002"
+    ]
+  },
+  "madini": {
+    "word": "madini",
+    "emoji": "💎",
+    "definition": "Maliasili kama dhahabu au chumvi inayopatikana ardhini au kwenye miamba.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "magamba ya migomba": {
+    "word": "magamba ya migomba",
+    "definition": "Tabaka za nje za shina la mgomba. Yakikauka yanaweza kutumika katika ujenzi wa nyumba za asili.",
+    "variations": [],
+    "pages": [
+      "pg007009_sec001"
+    ]
+  },
+  "magome ya miti": {
+    "word": "magome ya miti",
+    "definition": "Tabaka ngumu za nje zinazofunika mashina na matawi ya miti.",
+    "variations": [],
+    "pages": [
+      "pg007009_sec001"
+    ]
+  },
+  "mahindi": {
+    "word": "mahindi",
+    "emoji": "🌽",
+    "definition": "Zao lenye punje zinazokua kwenye gunzi. Punje zake zinaweza kusagwa kupata unga.",
+    "variations": [],
+    "pages": [
+      "pg016018_sec002"
+    ]
+  },
+  "majigambo": {
+    "word": "majigambo",
+    "emoji": "🗣️",
+    "definition": "Maneno ambayo mtu hutumia kujisifu au kutaja sifa zake kwa hisia.",
+    "variations": [
+      "kujigamba",
+      "ujigambe",
+      "kujisifia"
+    ],
+    "pages": [
+      "pg042043_sec001",
+      "pg046_sec001"
+    ]
+  },
+  "maktaba mtandao": {
+    "word": "maktaba mtandao",
+    "emoji": "📚💻",
+    "definition": "Mahali pa mtandaoni pa kupata na kusoma vitabu au nyenzo nyingine za kujifunza.",
+    "variations": [],
+    "pages": [
+      "pg006_sec001"
+    ]
+  },
+  "makuti": {
+    "word": "makuti",
+    "emoji": "🌴",
+    "definition": "Majani ya mnazi yanayoweza kutumiwa kuezeka paa.",
+    "variations": [],
+    "pages": [
+      "pg009011_sec002"
+    ]
+  },
+  "maleba": {
+    "word": "maleba",
+    "emoji": "🎭",
+    "definition": "Mavazi maalumu yanayovaliwa wakati wa kucheza ngoma au kuigiza.",
+    "pages": [
+      "pg049051_sec002"
+    ]
+  },
+  "malisho": {
+    "word": "malisho",
+    "definition": "Sehemu ambayo wanyama wa kufugwa hula nyasi na mimea mingine.",
+    "variations": [
+      "malishoni"
+    ],
+    "pages": [
+      "pg014016_sec002"
+    ]
+  },
+  "mapato": {
+    "word": "mapato",
+    "emoji": "💰",
+    "definition": "Fedha ambazo mtu au jamii hupata, kwa mfano kwa kufanya kazi au kuuza vitu.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "matete": {
+    "word": "matete",
+    "definition": "Mimea mirefu yenye mashina membamba ambayo yanaweza kutumika katika ujenzi.",
+    "variations": [],
+    "pages": [
+      "pg009011_sec002"
+    ]
+  },
+  "matope": {
+    "word": "matope",
+    "definition": "Udongo uliolowa na kuwa laini baada ya kuchanganyika na maji.",
+    "variations": [],
+    "pages": [
+      "pg007009_sec001"
+    ]
+  },
+  "maudhui": {
+    "word": "maudhui",
+    "emoji": "📖",
+    "definition": "Mambo yanayozungumziwa au kufundishwa katika kitabu, hadithi au somo.",
+    "variations": [],
+    "pages": [
+      "pg004005_sec001"
+    ]
+  },
+  "mbuni": {
+    "word": "mbuni",
+    "image": "./images/pg046-embedded-03.jpg",
+    "definition": "Ndege mkubwa mwenye shingo na miguu mirefu. Hawezi kuruka, lakini anaweza kukimbia kwa kasi.",
+    "pages": [
+      "pg046047_sec002"
+    ]
+  },
+  "mbuzi": {
+    "word": "mbuzi",
+    "emoji": "🐐",
+    "definition": "Mnyama anayefugwa kwa ajili ya kupata nyama, maziwa au bidhaa nyingine.",
+    "variations": [],
+    "pages": [
+      "pg014016_sec002"
+    ]
+  },
+  "mchezo wa kukimbia na kijiti": {
+    "word": "mchezo wa kukimbia na kijiti",
+    "image": "./images/pg055-embedded-01.jpg",
+    "definition": "Mbio za timu ambako mchezaji hubeba kijiti na kumpa mwenzake aendelee kukimbia.",
+    "variations": [
+      "mchezo wa kukimbia kwa kijiti"
+    ],
+    "pages": [
+      "pg052056_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "mchezo wa kutafuta mpira": {
+    "word": "mchezo wa kutafuta mpira",
+    "image": "./images/pg065-embedded-01.jpg",
+    "definition": "Mchezo wa timu mbili. Kila timu hujaribu kupeleka mpira kwa mtafutaji wake aliye nyuma ya timu nyingine.",
+    "pages": [
+      "pg064067_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "mdundo": {
+    "word": "mdundo",
+    "emoji": "🥁",
+    "definition": "Mpangilio wa mapigo unaojirudia. Unaweza kuufuata unapopiga makofi, kuimba au kucheza.",
+    "pages": [
+      "pg048049_sec001"
+    ]
+  },
+  "mfinyanzi": {
+    "word": "mfinyanzi",
+    "image": "./images/pg032-embedded-01.jpg",
+    "definition": "Mtu anayefinyanga udongo kutengeneza vitu kama vyungu na mitungi.",
+    "pages": [
+      "pg031033_sec002"
+    ]
+  },
+  "mgomba": {
+    "word": "mgomba",
+    "image": "./images/pg017-embedded-04.jpg",
+    "definition": "Mmea wenye majani mapana ambao huzaa ndizi.",
+    "variations": [
+      "migomba"
+    ],
+    "pages": [
+      "pg007009_sec001",
+      "pg016018_sec002"
+    ]
+  },
+  "michezo": {
+    "word": "michezo",
+    "definition": "Shughuli tunazofanya ili kufurahi, kufanya mazoezi au kushindana kwa kufuata kanuni.",
+    "variations": [
+      "mchezo"
+    ],
+    "pages": [
+      "pg001_sec001",
+      "pg006_sec001",
+      "pg043045_sec002",
+      "pg048049_sec001",
+      "pg049051_sec002",
+      "pg052056_sec001",
+      "pg057063_sec001",
+      "pg064067_sec001",
+      "pg068071_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "michezo sahili": {
+    "word": "michezo sahili",
+    "definition": "Michezo ambayo ni rahisi kuelewa na kucheza kwa kufuata maelekezo yake.",
+    "variations": [],
+    "pages": [
+      "pg006_sec001",
+      "pg052056_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "mifugo": {
+    "word": "mifugo",
+    "emoji": "🐄🐐",
+    "definition": "Wanyama au ndege wanaotunzwa na watu, kama ng’ombe, mbuzi na kuku.",
+    "variations": [],
+    "pages": [
+      "pg009011_sec002"
+    ]
+  },
+  "migodi": {
+    "word": "migodi",
+    "emoji": "⛏️",
+    "definition": "Mahali ambapo watu huchimba ardhi au miamba kupata madini.",
+    "variations": [
+      "migodini"
+    ],
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "mijongeo": {
+    "word": "mijongeo",
+    "emoji": "🤸",
+    "definition": "Namna mwili au viungo vyake vinavyosogea.",
+    "variations": [
+      "ujongeaji"
+    ],
+    "pages": [
+      "pg046047_sec002",
+      "pg048049_sec001"
+    ]
+  },
+  "mila": {
+    "word": "mila",
+    "definition": "Njia za kuishi au kufanya mambo ambazo jamii hurithisha kutoka kizazi kimoja hadi kingine.",
+    "pages": [
+      "pg049051_sec002"
+    ]
+  },
+  "mirunda": {
+    "word": "mirunda",
+    "definition": "Vijiti vya miti vinavyotumiwa katika ujenzi wa kuta za nyumba za asili.",
+    "variations": [],
+    "pages": [
+      "pg009011_sec002",
+      "pg013014_sec002"
+    ]
+  },
+  "mkaa": {
+    "word": "mkaa",
+    "definition": "Kipande cheusi kinachotokana na kuni zilizochomwa pasipo kugeuka majivu. Mkaa unaweza kuacha mistari kwenye karatasi.",
+    "pages": [
+      "pg036037_sec002"
+    ]
+  },
+  "mkonge": {
+    "word": "mkonge",
+    "image": "./images/pg017-embedded-02.jpg",
+    "definition": "Mmea wenye majani marefu na imara. Nyuzi zake hutumiwa kutengeneza kamba.",
+    "variations": [],
+    "pages": [
+      "pg016018_sec002"
+    ]
+  },
+  "mkorofi": {
+    "word": "mkorofi",
+    "definition": "Mtu anayependa kugombana au kuwasumbua wengine.",
+    "variations": [],
+    "pages": [
+      "pg023024_sec001"
+    ]
+  },
+  "mkwaju wa penalti": {
+    "word": "mkwaju wa penalti",
+    "image": "./images/pg069-embedded-01.jpg",
+    "definition": "Pigo la mpira kutoka sehemu maalumu mbele ya goli. Mchezaji hulenga kufunga goli ambalo golikipa analilinda.",
+    "variations": [
+      "mikwaju mitatu ya penalti",
+      "penalti"
+    ],
+    "pages": [
+      "pg068071_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "mpira wa miguu": {
+    "word": "mpira wa miguu",
+    "emoji": "⚽",
+    "definition": "Mchezo ambao timu mbili hujaribu kuingiza mpira kwenye goli la wapinzani, hasa kwa kupiga mpira kwa miguu.",
+    "pages": [
+      "pg068071_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "mpira wa tenisi": {
+    "word": "mpira wa tenisi",
+    "emoji": "🎾",
+    "definition": "Mpira mdogo wenye uso wenye manyoya mafupi. Katika kitabu hiki hutumika kulenga dango.",
+    "pages": [
+      "pg057063_sec001"
+    ]
+  },
+  "mpunga": {
+    "word": "mpunga",
+    "image": "./images/pg017-embedded-03.jpg",
+    "definition": "Mmea unaozaa punje ambazo huondolewa maganda ili kupata mchele.",
+    "variations": [],
+    "pages": [
+      "pg016018_sec002"
+    ]
+  },
+  "msasa": {
+    "word": "msasa",
+    "definition": "Karatasi yenye uso mkwaruzo inayosuguliwa kwenye mbao au sehemu nyingine ili ziwe laini.",
+    "pages": [
+      "pg033035_sec002"
+    ]
+  },
+  "msikiti": {
+    "word": "msikiti",
+    "emoji": "🕌",
+    "definition": "Mahali ambapo Waislamu hukutana kusali.",
+    "variations": [
+      "msikitini"
+    ],
+    "pages": [
+      "pg024026_sec002"
+    ]
+  },
+  "mtaala": {
+    "word": "mtaala",
+    "emoji": "📚",
+    "definition": "Mpango unaoeleza mambo ambayo wanafunzi wanapaswa kujifunza shuleni.",
+    "variations": [],
+    "pages": [
+      "pg006_sec001"
+    ]
+  },
+  "mtafutaji": {
+    "word": "mtafutaji",
+    "image": "./images/pg065-embedded-01.jpg",
+    "definition": "Mchezaji anayesubiri kupokea mpira katika eneo la kutafutia nyuma ya timu pinzani.",
+    "variations": [
+      "watafutaji"
+    ],
+    "pages": [
+      "pg064067_sec001"
+    ]
+  },
+  "mtumbwi": {
+    "word": "mtumbwi",
+    "emoji": "🛶",
+    "definition": "Chombo kidogo cha kusafiria majini, mara nyingi husukumwa kwa kasia.",
+    "variations": [
+      "mitumbwi"
+    ],
+    "pages": [
+      "pg018019_sec002"
+    ]
+  },
+  "mtungi": {
+    "word": "mtungi",
+    "emoji": "🏺",
+    "definition": "Chombo chenye tumbo pana na mdomo mwembamba. Mtungi wa udongo unaweza kutumiwa kuhifadhi maji.",
+    "pages": [
+      "pg039_sec001"
+    ]
+  },
+  "muhtasari": {
+    "word": "muhtasari",
+    "definition": "Maelezo mafupi yanayoonesha mambo muhimu. Muhtasari wa somo huonesha mambo ya kufundishwa.",
+    "variations": [],
+    "pages": [
+      "pg006_sec001"
+    ]
+  },
+  "mwamuzi": {
+    "word": "mwamuzi",
+    "definition": "Mtu anayesimamia mchezo na kuhakikisha wachezaji wanafuata kanuni.",
+    "pages": [
+      "pg052056_sec001"
+    ]
+  },
+  "mwanzi": {
+    "word": "mwanzi",
+    "definition": "Mmea mrefu wenye shina lenye mafundo na nafasi tupu ndani. Mashina yake yanaweza kutumika kujenga.",
+    "variations": [
+      "mianzi"
+    ],
+    "pages": [
+      "pg009011_sec002"
+    ]
+  },
+  "mwiko": {
+    "word": "mwiko",
+    "definition": "Kifaa chenye mpini na sehemu pana mwishoni, kinachotumiwa kukoroga au kupakua chakula. Mara nyingi hutengenezwa kwa mbao.",
+    "pages": [
+      "pg033035_sec002",
+      "pg039_sec001"
+    ]
+  },
+  "mwonekano": {
+    "word": "mwonekano",
+    "definition": "Jinsi kitu au mtu anavyoonekana machoni, kama umbo au rangi yake.",
+    "pages": [
+      "pg043045_sec002"
+    ]
+  },
+  "nafaka": {
+    "word": "nafaka",
+    "emoji": "🌾",
+    "definition": "Mbegu kama mahindi, mchele na mtama, ambazo hutumika kuwa chakula.",
+    "pages": [
+      "pg035036_sec002"
+    ]
+  },
+  "ndoano": {
+    "word": "ndoano",
+    "emoji": "🎣",
+    "definition": "Kifaa kidogo cha chuma kilichopinda kinachotumiwa kuvulia samaki.",
+    "variations": [],
+    "pages": [
+      "pg018019_sec002"
+    ]
+  },
+  "nembo": {
+    "word": "nembo",
+    "definition": "Picha ndogo au alama inayotambulisha kitu, kama programu au taasisi.",
+    "pages": [
+      "pg068071_sec001"
+    ]
+  },
+  "ngoma za asili": {
+    "word": "ngoma za asili",
+    "emoji": "🪘",
+    "definition": "Michezo ya kucheza kwa kufuata mapigo ya muziki ambayo jamii imerithisha kwa muda mrefu.",
+    "variations": [
+      "ngoma gani ya asili"
+    ],
+    "pages": [
+      "pg049051_sec002"
+    ]
+  },
+  "ngonjera": {
+    "word": "ngonjera",
+    "emoji": "🗣️",
+    "definition": "Shairi ambalo watu hulitamba, mara nyingi kwa kujibizana kwa zamu.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "ng’ombe": {
+    "word": "ng’ombe",
+    "emoji": "🐄",
+    "definition": "Mnyama mkubwa anayefugwa. Ng’ombe hutupatia maziwa na nyama.",
+    "variations": [
+      "ng'ombe"
+    ],
+    "pages": [
+      "pg014016_sec002",
+      "pg042043_sec001"
+    ]
+  },
+  "njiwa": {
+    "word": "njiwa",
+    "emoji": "🕊️",
+    "definition": "Ndege ambaye huishi karibu na watu na pia anaweza kufugwa.",
+    "variations": [],
+    "pages": [
+      "pg021_sec001"
+    ]
+  },
+  "nyavu": {
+    "word": "nyavu",
+    "definition": "Vifaa vilivyotengenezwa kwa nyuzi zilizounganishwa na kuacha matundu. Wavuvi hutumia nyavu kukamata samaki.",
+    "variations": [],
+    "pages": [
+      "pg018019_sec002"
+    ]
+  },
+  "nyumba ya asili": {
+    "word": "nyumba ya asili",
+    "definition": "Nyumba inayojengwa kwa kufuata njia za jadi za jamii husika na kutumia vifaa kama fito, udongo au nyasi.",
+    "variations": [
+      "nyumba za asili"
+    ],
+    "pages": [
+      "pg007009_sec001",
+      "pg013014_sec002"
+    ]
+  },
+  "nyumba ya banda": {
+    "word": "nyumba ya banda",
+    "image": "./images/pg010-embedded-01.jpg",
+    "definition": "Nyumba ya asili yenye paa linaloteremka pande mbili.",
+    "variations": [
+      "nyumba za banda",
+      "banda"
+    ],
+    "pages": [
+      "pg007009_sec001",
+      "pg009011_sec002",
+      "pg013014_sec002"
+    ]
+  },
+  "nyumba ya msonge": {
+    "word": "nyumba ya msonge",
+    "image": "./images/pg008-embedded-01.jpg",
+    "definition": "Nyumba ya asili yenye paa lililochongoka kuelekea juu.",
+    "variations": [
+      "nyumba za msonge",
+      "msonge"
+    ],
+    "pages": [
+      "pg007009_sec001",
+      "pg013014_sec002"
+    ]
+  },
+  "nyumba ya tembe": {
+    "word": "nyumba ya tembe",
+    "image": "./images/pg012-embedded-01.jpg",
+    "definition": "Nyumba ya asili yenye paa tambarare, ambalo linaweza kufunikwa kwa nyasi na udongo.",
+    "variations": [
+      "nyumba za tembe",
+      "tembe"
+    ],
+    "pages": [
+      "pg007009_sec001",
+      "pg011013_sec002",
+      "pg013014_sec002"
+    ]
+  },
+  "oanisha": {
+    "word": "oanisha",
+    "definition": "Linganisha vitu vya makundi mawili na uunganishe kila kitu na kinacholingana nacho.",
+    "variations": [],
+    "pages": [
+      "pg013014_sec002",
+      "pg039_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "paa": {
+    "word": "paa",
+    "definition": "Sehemu ya juu ya nyumba inayofunika na kulinda watu dhidi ya mvua na jua.",
+    "variations": [],
+    "pages": [
+      "pg007009_sec001",
+      "pg009011_sec002",
+      "pg011013_sec002"
+    ]
+  },
+  "paa lililochongoka": {
+    "word": "paa lililochongoka",
+    "image": "./images/pg008-embedded-02.jpg",
+    "definition": "Paa ambalo pande zake hukutana kwenye ncha juu, kama paa la nyumba ya msonge.",
+    "variations": [],
+    "pages": [
+      "pg007009_sec001"
+    ]
+  },
+  "pakua": {
+    "word": "pakua",
+    "emoji": "⬇️",
+    "definition": "Chukua programu au faili kutoka mtandaoni na uiweke katika simu, tabuleti au kompyuta.",
+    "pages": [
+      "pg068071_sec001"
+    ]
+  },
+  "papa": {
+    "word": "papa",
+    "emoji": "🦈",
+    "definition": "Samaki wa baharini mwenye mwili mrefu na pezi linaloonekana juu ya mgongo wake.",
+    "variations": [],
+    "pages": [
+      "pg018019_sec002"
+    ]
+  },
+  "patasi": {
+    "word": "patasi",
+    "definition": "Kifaa chenye ncha kali bapa kinachotumika kuchonga au kukata sehemu ya mbao au jiwe.",
+    "pages": [
+      "pg033035_sec002"
+    ]
+  },
+  "penseli": {
+    "word": "penseli",
+    "emoji": "✏️",
+    "definition": "Kifaa cha kuchora au kuandika. Mara nyingi alama zake zinaweza kufutwa kwa kifutio.",
+    "pages": [
+      "pg036037_sec002"
+    ]
+  },
+  "pinzani": {
+    "word": "pinzani",
+    "emoji": "👥",
+    "definition": "Mchezaji au timu inayoshindana na wewe katika mchezo.",
+    "variations": [
+      "mpinzani",
+      "timu pinzani"
+    ],
+    "pages": [
+      "pg052056_sec001",
+      "pg064067_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "programu ya kidigiti": {
+    "word": "programu ya kidigiti",
+    "emoji": "📱",
+    "definition": "Programu inayofanya kazi kwenye kifaa kama kompyuta, tabuleti au simu janja.",
+    "pages": [
+      "pg068071_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "pundamilia": {
+    "word": "pundamilia",
+    "emoji": "🦓",
+    "definition": "Mnyama wa porini anayefanana na farasi na mwenye mistari myeusi na myeupe mwilini.",
+    "pages": [
+      "pg042043_sec001"
+    ]
+  },
+  "pweza": {
+    "word": "pweza",
+    "emoji": "🐙",
+    "definition": "Mnyama wa baharini mwenye mikono minane.",
+    "variations": [],
+    "pages": [
+      "pg018019_sec002"
+    ]
+  },
+  "rushwa": {
+    "word": "rushwa",
+    "definition": "Kutoa au kupokea fedha au zawadi ili kupata jambo kwa njia isiyo ya haki.",
+    "variations": [],
+    "pages": [
+      "pg022_sec001"
+    ]
+  },
+  "sanaa": {
+    "word": "sanaa",
+    "emoji": "🎨",
+    "definition": "Kazi ya kutumia ubunifu kuonesha mawazo au hisia, kama kuchora, kuimba au kuigiza.",
+    "variations": [],
+    "pages": [
+      "pg001_sec001",
+      "pg006_sec001",
+      "pg028030_sec001",
+      "pg031033_sec002",
+      "pg036037_sec002",
+      "pg039_sec001",
+      "pg046_sec001",
+      "pg046047_sec002",
+      "pg048049_sec001",
+      "pg051_sec002"
+    ]
+  },
+  "sarakasi": {
+    "word": "sarakasi",
+    "emoji": "🤸",
+    "definition": "Sanaa inayotumia mwili kufanya matendo kama kuruka, kujikunja na kujinyoosha kwa mitindo mbalimbali.",
+    "pages": [
+      "pg048049_sec001"
+    ]
+  },
+  "shukurani": {
+    "word": "shukurani",
+    "definition": "Maneno au matendo ya kuonesha kuwa umethamini msaada au wema uliopata.",
+    "variations": [],
+    "pages": [
+      "pg004005_sec001"
+    ]
+  },
+  "sikukuu za kidini": {
+    "word": "sikukuu za kidini",
+    "definition": "Siku maalumu ambazo watu huadhimisha kulingana na imani yao ya dini.",
+    "variations": [
+      "sherehe za kidini"
+    ],
+    "pages": [
+      "pg024026_sec002",
+      "pg027_sec001"
+    ]
+  },
+  "simu janja": {
+    "word": "simu janja",
+    "emoji": "📱",
+    "definition": "Simu inayoweza kuendesha programu na kuunganishwa na intaneti, pamoja na kupiga simu.",
+    "pages": [
+      "pg068071_sec001"
+    ]
+  },
+  "sindano": {
+    "word": "sindano",
+    "emoji": "🪡",
+    "definition": "Kifaa chembamba kinachotumiwa kupitisha uzi wakati wa kushona. Sindano maalumu hutumiwa pia kufuma.",
+    "variations": [],
+    "pages": [
+      "pg028030_sec001",
+      "pg030031_sec002"
+    ]
+  },
+  "stadi": {
+    "word": "stadi",
+    "definition": "Uwezo unaopatikana kwa kujifunza na kufanya mazoezi.",
+    "pages": [
+      "pg068071_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "sungura": {
+    "word": "sungura",
+    "emoji": "🐇",
+    "definition": "Mnyama mwenye masikio marefu anayesogea kwa kurukaruka.",
+    "variations": [],
+    "pages": [
+      "pg014016_sec002",
+      "pg021_sec001",
+      "pg043045_sec002",
+      "pg046_sec001"
+    ]
+  },
+  "tabuleti": {
+    "word": "tabuleti",
+    "definition": "Kifaa cha kielektroniki chenye skrini kubwa ya kugusa kinachoweza kuendesha programu.",
+    "pages": [
+      "pg068071_sec001"
+    ]
+  },
+  "tambarare": {
+    "word": "tambarare",
+    "definition": "Sehemu iliyo sawa na isiyoteremka sana, kama paa la nyumba ya tembe.",
+    "variations": [],
+    "pages": [
+      "pg011013_sec002",
+      "pg057063_sec001",
+      "pg064067_sec001"
+    ]
+  },
+  "taswira": {
+    "word": "taswira",
+    "emoji": "🪞",
+    "definition": "Picha inayofanana na kitu au mtu. Unapojitazama kwenye kioo, unaona taswira yako.",
+    "pages": [
+      "pg043045_sec002",
+      "pg046047_sec002"
+    ]
+  },
+  "TEHAMA": {
+    "word": "TEHAMA",
+    "emoji": "💻",
+    "definition": "Kifupi cha Teknolojia ya Habari na Mawasiliano. Ni matumizi ya vifaa kama simu na kompyuta kupata, kutuma au kuhifadhi habari.",
+    "pages": [
+      "pg068071_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "tesa": {
+    "word": "tesa",
+    "definition": "Kifaa cha mkono chenye makali kinachotumiwa katika kazi ya kuchonga mbao.",
+    "pages": [
+      "pg033035_sec002"
+    ]
+  },
+  "timu": {
+    "word": "timu",
+    "emoji": "👥",
+    "definition": "Kundi la wachezaji wanaoshirikiana ili kucheza au kushindana pamoja.",
+    "pages": [
+      "pg052056_sec001",
+      "pg064067_sec001",
+      "pg071072_sec002"
+    ]
+  },
+  "toleo": {
+    "word": "toleo",
+    "emoji": "📕",
+    "definition": "Kitabu kilichotolewa kwa wasomaji kwa wakati fulani. Toleo jipya linaweza kuwa na marekebisho.",
+    "variations": [],
+    "pages": [
+      "pg002_sec001",
+      "pg006_sec001"
+    ]
+  },
+  "tovuti": {
+    "word": "tovuti",
+    "emoji": "🌐",
+    "definition": "Ukurasa au mkusanyiko wa kurasa za mtandaoni zinazoweza kufunguliwa kwa simu au kompyuta.",
+    "variations": [],
+    "pages": [
+      "pg002_sec001"
+    ]
+  },
+  "tupa": {
+    "word": "tupa",
+    "definition": "Katika uchongaji, tupa ni kifaa chenye uso mkwaruzo cha kusugua au kulainisha sehemu ya kitu.",
+    "pages": [
+      "pg033035_sec002"
+    ]
+  },
+  "twiga": {
+    "word": "twiga",
+    "emoji": "🦒",
+    "definition": "Mnyama wa porini mwenye shingo na miguu mirefu. Hufikia majani yaliyo juu ya miti.",
+    "pages": [
+      "pg042043_sec001"
+    ]
+  },
+  "ubunifu": {
+    "word": "ubunifu",
+    "emoji": "🎨",
+    "definition": "Kutumia mawazo yako kutunga, kuchora au kutengeneza kitu kwa namna mpya.",
+    "variations": [
+      "bunifu"
+    ],
+    "pages": [
+      "pg033035_sec002",
+      "pg040041_sec001",
+      "pg046_sec001",
+      "pg051_sec002"
+    ]
+  },
+  "uchapishaji": {
+    "word": "uchapishaji",
+    "emoji": "🖨️",
+    "definition": "Kuandaa na kutoa kitabu au maandishi ili watu wayasome.",
+    "variations": [
+      "kuchapisha",
+      "kilichochapishwa"
+    ],
+    "pages": [
+      "pg002_sec001",
+      "pg006_sec001"
+    ]
+  },
+  "uchongaji": {
+    "word": "uchongaji",
+    "image": "./images/pg033-embedded-01.jpg",
+    "definition": "Sanaa ya kukata au kuondoa sehemu za mbao, jiwe au kitu kingine ili kupata umbo linalotakiwa.",
+    "variations": [
+      "kuchonga",
+      "chonga",
+      "vilivyochongwa"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg033035_sec002",
+      "pg039_sec001"
+    ]
+  },
+  "uchoraji": {
+    "word": "uchoraji",
+    "emoji": "✏️",
+    "definition": "Sanaa ya kutengeneza picha kwa mistari au rangi juu ya karatasi au uso mwingine.",
+    "variations": [
+      "kuchora",
+      "chora"
+    ],
+    "pages": [
+      "pg007009_sec001",
+      "pg009011_sec002",
+      "pg011013_sec002",
+      "pg018019_sec002",
+      "pg021_sec001",
+      "pg028030_sec001",
+      "pg035036_sec002",
+      "pg036037_sec002",
+      "pg052056_sec001",
+      "pg057063_sec001",
+      "pg064067_sec001"
+    ]
+  },
+  "uchumi": {
+    "word": "uchumi",
+    "emoji": "💰",
+    "definition": "Namna ambavyo watu au nchi huzalisha, huuza na kutumia vitu na fedha.",
+    "pages": [
+      "pg040041_sec001",
+      "pg042043_sec001"
+    ]
+  },
+  "uchumi wa buluu": {
+    "word": "uchumi wa buluu",
+    "emoji": "🌊",
+    "definition": "Shughuli za kujipatia kipato kwa kutumia rasilimali za bahari kwa uangalifu, kama uvuvi na usafiri wa majini.",
+    "variations": [
+      "buluu uchumi"
+    ],
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "udongo": {
+    "word": "udongo",
+    "definition": "Tabaka la juu la ardhi ambalo mimea huweza kuota. Udongo wa aina fulani hutumiwa kujenga au kufinyanga.",
+    "variations": [],
+    "pages": [
+      "pg009011_sec002",
+      "pg011013_sec002",
+      "pg013014_sec002",
+      "pg031033_sec002"
+    ]
+  },
+  "udongo wa mfinyanzi": {
+    "word": "udongo wa mfinyanzi",
+    "emoji": "🏺",
+    "definition": "Udongo unaoweza kupewa umbo ukiwa na maji. Hutumiwa kufinyanga vyungu, vikombe na vitu vingine.",
+    "pages": [
+      "pg031033_sec002"
+    ]
+  },
+  "ufinyanzi": {
+    "word": "ufinyanzi",
+    "image": "./images/pg032-embedded-01.jpg",
+    "definition": "Sanaa ya kutumia mikono kuupa udongo umbo la kitu, kama chungu, kikombe au sahani.",
+    "variations": [
+      "kufinyanga"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg031033_sec002",
+      "pg039_sec001"
+    ]
+  },
+  "ufugaji": {
+    "word": "ufugaji",
+    "image": "./images/pg015-embedded-01.jpg",
+    "definition": "Kutunza wanyama au ndege kwa kuwapa chakula, maji na mahali pa kuishi.",
+    "variations": [
+      "kufuga",
+      "wanafugwa",
+      "wafugwao",
+      "wanaofugwa"
+    ],
+    "pages": [
+      "pg014016_sec002",
+      "pg021_sec001"
+    ]
+  },
+  "ufukara": {
+    "word": "ufukara",
+    "definition": "Hali ya kukosa mahitaji muhimu kwa sababu ya kuwa na mali au fedha kidogo.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "ukili": {
+    "word": "ukili",
+    "image": "./images/pg038-embedded-01.jpg",
+    "definition": "Mkanda mrefu unaotengenezwa kwa kusuka vipande vyembamba vya majani ya ukindu.",
+    "pages": [
+      "pg038_sec001"
+    ]
+  },
+  "ukindu": {
+    "word": "ukindu",
+    "image": "./images/pg038-embedded-01.jpg",
+    "definition": "Mmea wenye majani marefu yanayotumiwa kusuka ukili na kutengeneza vitu kama mikeka.",
+    "pages": [
+      "pg038_sec001"
+    ]
+  },
+  "umahiri": {
+    "word": "umahiri",
+    "definition": "Uwezo wa kufanya jambo vizuri kwa kutumia maarifa na mazoezi.",
+    "variations": [],
+    "pages": [
+      "pg006_sec001"
+    ]
+  },
+  "umbo": {
+    "word": "umbo",
+    "definition": "Jinsi kitu kilivyo, kwa mfano kama kina kona au ni cha mviringo.",
+    "variations": [
+      "maumbo"
+    ],
+    "pages": [
+      "pg033035_sec002",
+      "pg035036_sec002",
+      "pg064067_sec001"
+    ]
+  },
+  "ushirikiano": {
+    "word": "ushirikiano",
+    "emoji": "🤝",
+    "definition": "Kufanya kazi pamoja na kusaidiana ili kufanikisha jambo.",
+    "variations": [],
+    "pages": [
+      "pg023024_sec001"
+    ]
+  },
+  "ususi": {
+    "word": "ususi",
+    "image": "./images/pg038-embedded-01.jpg",
+    "definition": "Kazi ya kupitisha vipande vya majani, nyuzi au kamba kimoja juu na kingine chini ili vishikane.",
+    "variations": [
+      "kusuka",
+      "suka"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg038_sec001"
+    ]
+  },
+  "utamaduni": {
+    "word": "utamaduni",
+    "definition": "Namna ya maisha ya jamii, kama lugha, mavazi, vyakula na desturi zake.",
+    "variations": [],
+    "pages": [
+      "pg001_sec001",
+      "pg006_sec001",
+      "pg007009_sec001",
+      "pg049051_sec002"
+    ]
+  },
+  "utani": {
+    "word": "utani",
+    "emoji": "😄",
+    "definition": "Maneno au matendo ya kufurahisha kwa mzaha.",
+    "pages": [
+      "pg043045_sec002"
+    ]
+  },
+  "utendaji wa mwili": {
+    "word": "utendaji wa mwili",
+    "emoji": "🤸",
+    "definition": "Kutumia mijongeo ya mwili kufanya jambo, kama kucheza ngoma, kuigiza au kufanya sarakasi.",
+    "pages": [
+      "pg046047_sec002",
+      "pg048049_sec001",
+      "pg051_sec002"
+    ]
+  },
+  "uvumilivu": {
+    "word": "uvumilivu",
+    "definition": "Kuwa mtulivu unapokabiliwa na jambo gumu au unapohitaji kusubiri.",
+    "variations": [
+      "mvumilivu"
+    ],
+    "pages": [
+      "pg022_sec001",
+      "pg023024_sec001"
+    ]
+  },
+  "uvuvi": {
+    "word": "uvuvi",
+    "image": "./images/pg019-embedded-01.jpg",
+    "definition": "Shughuli ya kuvua samaki katika maji kama ziwa, mto au bahari.",
+    "variations": [
+      "uvuaji"
+    ],
+    "pages": [
+      "pg014016_sec002",
+      "pg018019_sec002",
+      "pg021_sec001"
+    ]
+  },
+  "uzi": {
+    "word": "uzi",
+    "emoji": "🧵",
+    "definition": "Kamba nyembamba sana inayotumiwa kushona au kufuma vitu kama nguo.",
+    "variations": [
+      "nyuzi"
+    ],
+    "pages": [
+      "pg028030_sec001",
+      "pg030031_sec002",
+      "pg038_sec001"
+    ]
+  },
+  "vyungu": {
+    "word": "vyungu",
+    "emoji": "🏺",
+    "definition": "Vyombo vinavyofinyangwa kwa udongo. Chungu kinaweza kutumiwa kupikia au kuhifadhi vitu.",
+    "pages": [
+      "pg031033_sec002"
+    ]
+  },
+  "waandishi": {
+    "word": "waandishi",
+    "emoji": "✍️",
+    "definition": "Watu wanaoandika vitabu, hadithi au maandishi mengine.",
+    "variations": [],
+    "pages": [
+      "pg004005_sec001"
+    ]
+  },
+  "wahariri": {
+    "word": "wahariri",
+    "emoji": "📝",
+    "definition": "Watu wanaopitia na kurekebisha maandishi kabla yakachapishwa.",
+    "variations": [],
+    "pages": [
+      "pg004005_sec001"
+    ]
+  },
+  "wahujumu": {
+    "word": "wahujumu",
+    "definition": "Watu wanaoharibu mali au kuzuia kazi nzuri ya wengine kwa makusudi.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "wajibu": {
+    "word": "wajibu",
+    "definition": "Jambo unalopaswa kufanya, kama kutunza kitabu ulichopewa.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "walezi": {
+    "word": "walezi",
+    "definition": "Watu wanaowatunza na kuwaongoza watoto.",
+    "variations": [],
+    "pages": [
+      "pg024026_sec002"
+    ]
+  },
+  "watalii": {
+    "word": "watalii",
+    "emoji": "📷",
+    "definition": "Watu wanaosafiri kutembelea maeneo na kuona vitu kama wanyama, miji au mandhari.",
+    "pages": [
+      "pg042043_sec001"
+    ]
+  },
+  "watazamaji": {
+    "word": "watazamaji",
+    "emoji": "👀",
+    "definition": "Watu wanaoangalia mchezo, ngoma, maigizo au onyesho.",
+    "pages": [
+      "pg043045_sec002",
+      "pg046047_sec002"
+    ]
+  },
+  "wavuvi": {
+    "word": "wavuvi",
+    "emoji": "🎣",
+    "definition": "Watu wanaofanya kazi ya kuvua samaki.",
+    "variations": [],
+    "pages": [
+      "pg018019_sec002"
+    ]
+  },
+  "yaliyomo": {
+    "word": "yaliyomo",
+    "emoji": "📑",
+    "definition": "Orodha ya mada zilizomo kitabuni na kurasa zinakoanzia.",
+    "variations": [],
+    "pages": [
+      "pg003_sec001"
+    ]
+  },
+  "yamesheheni": {
+    "word": "yamesheheni",
+    "definition": "Yamejaa kwa wingi.",
+    "pages": [
+      "pg040041_sec001"
+    ]
+  },
+  "zao": {
+    "word": "zao",
+    "emoji": "🌽",
+    "definition": "Kitu kinachopatikana baada ya kupanda na kuvuna mmea, kama mahindi au viazi.",
+    "variations": [
+      "mazao"
+    ],
+    "pages": [
+      "pg016018_sec002"
+    ]
+  }
+}
